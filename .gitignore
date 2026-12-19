@@ -1,5 +1,16 @@
-# Object file
-*.o
+# Rust build artifacts
+/target/
+**/*.rs.bk
+*.pdb
 
-# Ada Library Information
-*.ali
+# Local review / scratch notes
+/anti-slop/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
